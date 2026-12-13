@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+httpx
+beautifulsoup4
+playwright
+pydantic
+pydantic-settings
+python-dotenv
+tldextract
+tenacity
+rapidfuzz
+pytest
+pytest-asyncio
